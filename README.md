@@ -1,7 +1,9 @@
 # 👋 ¡Hola! Soy David Alejandro Meyer Romero 🤖
 
 ```txt
+================================
 🎓 Estudiante Tecnólogo ADSO 🎓
+================================
 ```
 
 ## Bienvenido/a a mi perfil
@@ -47,11 +49,17 @@ Actualmente estoy en la etapa lectiva y me encuentro buscando prácticas para in
 | index_informal_projects | Proyectos autodidactas. | [index_informal_projects](https://github.com/Ze-ni-tsu/index_informal_projects) |
 | index_dummy_projects | Proyectos sin ningún propósito o finalidad específico o claro. | [index_dummy_projects](https://github.com/Ze-ni-tsu/index_dummy_projects) |
 
-## CV Digital
+## Proyectos Destacados
+
+| | **Nombre Proyecto** | **Licencia** | **URL** |
+| :---: | :---: | :---: | :---: |
+| 1 | Proyecto-Eien-System | MIT | [Proyecto-Eien-System](https://github.com/Ze-ni-tsu/Proyecto-Eien-System) |
+
+## 🔰 CV Digital
 
 Para mayor información y conocerme mejor, ingresa a mi [CV Digital](https://ze-ni-tsu.github.io/Ze-ni-tsu/)
 
-## 👨🏻‍💻 Contacto
+## Contacto
 
 | Plataforma | Dirección |
 | :---: | :---: |
