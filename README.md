@@ -29,7 +29,6 @@ Actualmente estoy en la etapa lectiva y me encuentro buscando prácticas para in
 | :---: | :---: | :---: | :---: | :---: |
 | ✅ | Fase 1 | Fundamentos de Ciberseguridad & SecOps | IBM & Cisco | Colombia |
 | 🔄 | Fase 2 | Tecnólogo ADSO | SENA | Colombia |
-| 🔄 | Fase 3 | Pre-Mecatrónica | Autodidacta | Colombia |
 
 ## Tecnologías Más Usadas
 
